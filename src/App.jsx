@@ -6,30 +6,29 @@ import InterestQuiz from './pages/InterestQuiz.jsx'
 import CareerResults from './pages/CareerResults.jsx'
 import ExploreCareers from './pages/ExploreCareers.jsx'
 import CareerDetails from './pages/CareerDetails.jsx'
-import TeamScreen from './components/TeamScreen.jsx'
+import CompareCareers from './pages/CompareCareers.jsx'
+import TryAJob from './pages/TryAJob.jsx'
+import TaskFeedback from './pages/TaskFeedback.jsx'
+import CareerRoadmap from './pages/CareerRoadmap.jsx'
+import SavedCareers from './pages/SavedCareers.jsx'
+import EmptyState from './pages/EmptyState.jsx'
 import './App.css'
+import './styles/zhaniya.css'
 
 export default function App() {
-  return (
-    <BrowserRouter>
-      <CareerProvider>
-        <Routes>
-          <Route path="/" element={<Welcome/>}/>
-          <Route path="/interests" element={<ChooseInterests/>}/>
-          <Route path="/quiz" element={<InterestQuiz/>}/>
-          <Route path="/results" element={<CareerResults/>}/>
-          <Route path="/explore" element={<ExploreCareers/>}/>
-          <Route path="/career/:id" element={<CareerDetails/>}/>
-          {/* Zhaniya: replace only these six temporary routes. */}
-          <Route path="/compare" element={<TeamScreen title="Compare Careers"/>}/>
-          <Route path="/try-job" element={<TeamScreen title="Try a Job"/>}/>
-          <Route path="/feedback" element={<TeamScreen title="Task Feedback"/>}/>
-          <Route path="/roadmap" element={<TeamScreen title="Career Roadmap"/>}/>
-          <Route path="/saved" element={<TeamScreen title="Saved Careers" saved/>}/>
-          <Route path="/empty" element={<TeamScreen title="Empty State" saved/>}/>
-          <Route path="*" element={<Navigate to="/" replace/>}/>
-        </Routes>
-      </CareerProvider>
-    </BrowserRouter>
-  )
+  return <BrowserRouter><CareerProvider><Routes>
+    <Route path="/" element={<Welcome/>}/>
+    <Route path="/interests" element={<ChooseInterests/>}/>
+    <Route path="/quiz" element={<InterestQuiz/>}/>
+    <Route path="/results" element={<CareerResults/>}/>
+    <Route path="/explore" element={<ExploreCareers/>}/>
+    <Route path="/career/:id" element={<CareerDetails/>}/>
+    <Route path="/compare" element={<CompareCareers/>}/>
+    <Route path="/try-job" element={<TryAJob/>}/>
+    <Route path="/feedback" element={<TaskFeedback/>}/>
+    <Route path="/roadmap" element={<CareerRoadmap/>}/>
+    <Route path="/saved" element={<SavedCareers/>}/>
+    <Route path="/empty" element={<EmptyState/>}/>
+    <Route path="*" element={<Navigate to="/" replace/>}/>
+  </Routes></CareerProvider></BrowserRouter>
 }

@@ -1,0 +1,113 @@
+/* Zhaniya's screens — 390 × 844 mobile layout */
+.zhaniya-screen{gap:0;overflow-x:hidden}
+.zhaniya-screen h1{font-family:var(--font-heading);font-size:32px;font-weight:700;line-height:40px;margin-top:12px}
+.zhaniya-screen .screen-header{margin-bottom:0}
+.zhaniya-screen .btn{min-height:51px;font-size:14px}
+.text-button{border:0;background:transparent;color:var(--plum);font-size:12px;font-weight:500}
+.compare-screen h1{margin-bottom:18px}
+.compare-choice-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}
+.compare-choice{min-width:0;min-height:112px;padding:8px 7px;border:0;border-radius:16px;background:var(--white);display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:3px}
+.compare-choice strong{font-family:var(--font-heading);font-size:14px;line-height:19px;font-weight:800;overflow-wrap:anywhere}
+.compare-choice span:not(.radio-dot){font-size:10px;color:var(--text-secondary);line-height:14px}
+.comparison-panel{background:var(--white);border-radius:24px;padding:10px 12px 14px;display:flex;flex-direction:column;gap:8px}
+.comparison-heading{display:grid;grid-template-columns:1fr 1fr;gap:12px;background:var(--cream);border-radius:10px;padding:8px 7px;font-size:10px;line-height:14px}
+.comparison-row{display:flex;flex-direction:column;gap:7px}
+.comparison-row h3{font-family:var(--font-body);font-size:11px;font-weight:600;line-height:16px;background:var(--cream);border-radius:8px;padding:5px 8px}
+.comparison-columns{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:0 7px 6px;border-bottom:1px solid var(--border)}
+.comparison-columns p{font-size:10px;line-height:14px;color:var(--plum)}
+.skills-focus{margin-top:10px;background:var(--white);border-radius:16px;padding:12px 14px 10px}
+.skills-focus h2{font-size:16px;line-height:22px;margin-bottom:6px}
+.skills-focus div{display:flex;justify-content:space-between;gap:10px}
+.skills-focus strong{font-size:11px;line-height:16px;font-weight:600}
+.skills-focus p{font-size:10px;color:var(--text-secondary);margin-top:4px}
+.compare-actions{margin-top:auto;padding-top:12px;display:flex;flex-direction:column;gap:8px}
+.compare-change{align-self:center;min-height:20px}
+.compare-actions .btn{min-height:51px}
+
+/* Try a Job */
+.try-job-screen h1{margin-top:10px;margin-bottom:14px}
+.task-duration{display:inline-flex;align-items:center;justify-content:center;min-width:124px;height:22px;padding:0 16px;border-radius:999px;background:var(--sage-green);font-size:12px;font-weight:600;margin-bottom:8px}
+.task-prompt{font-size:14px;line-height:20px;margin-bottom:16px}
+.poster-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.poster-option{min-width:0;border:0;background:transparent;text-align:left}
+.poster-art{height:200px;border:1px solid var(--border);border-radius:16px;overflow:hidden;padding:12px;background:white;color:var(--plum);display:flex;flex-direction:column}
+.poster-option.is-selected .poster-art{border:2px solid var(--sage-green);padding:11px}
+.poster-clear{background:var(--soft-yellow);gap:0}
+.poster-flat-copy{display:flex;flex-direction:column;gap:8px;font-size:10px;line-height:14px}
+.poster-brand{font-size:9px;line-height:13px;font-weight:800}
+.poster-message{font-family:var(--font-heading);font-size:20px;line-height:25px;margin-top:10px;font-weight:800}
+.poster-time{font-size:9px;line-height:13px;margin-top:10px;font-weight:800}
+.poster-details{font-size:10px;line-height:14px;margin-top:8px}
+.poster-answer{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:12px;line-height:20px}
+.poster-answer .radio-dot{width:18px;height:18px}
+.poster-option.is-selected .radio-dot::after{content:'';position:absolute;inset:3px;border-radius:50%;background:var(--plum)}
+.scenario-options{display:flex;flex-direction:column;gap:12px}
+.scenario-option{display:flex;flex-direction:column;align-items:flex-start;gap:12px;min-height:118px;padding:16px;border:1px solid var(--border);border-radius:16px;background:var(--white);text-align:left;font-size:14px;line-height:20px}
+.scenario-option.is-selected{background:var(--sage-green);border:2px solid var(--plum);padding:15px}
+.scenario-option-top{display:flex;align-items:center;gap:10px}
+.scenario-option-top strong{font-size:13px}
+.scenario-option.is-selected .radio-dot::after{content:'';position:absolute;inset:3px;border-radius:50%;background:var(--plum)}
+.selection-hint{font-size:12px;color:var(--text-secondary);margin-top:12px}
+.try-job-action{margin-top:auto;padding-top:20px}
+
+/* Task feedback */
+.feedback-screen{align-items:stretch}
+.feedback-screen>.icon-button{margin-bottom:12px}
+.feedback-symbol{width:88px;height:88px;border-radius:50%;display:grid;place-items:center;margin:0 auto 12px;background:var(--sage-green);color:var(--plum)}
+.feedback-symbol.needs-practice{background:var(--soft-yellow)}
+.feedback-screen h1{font-family:var(--font-heading);font-size:40px;font-weight:800;line-height:48px;text-align:center;margin:0 0 4px}
+.feedback-summary{font-size:13px;line-height:20px;text-align:center;margin:0 0 22px}
+.feedback-points{background:var(--white);border-radius:16px;padding:8px 12px;display:flex;flex-direction:column}
+.feedback-point{display:grid;grid-template-columns:56px 1fr;gap:12px;align-items:center;min-height:92px;padding:10px 0;border-bottom:1px solid var(--border)}
+.feedback-point:last-child{border-bottom:0}
+.feedback-number{width:46px;height:46px;border-radius:8px;display:grid;place-items:center;font-family:var(--font-heading);font-size:20px;font-weight:700}
+.tone-sage{background:var(--sage-green)}
+.tone-yellow{background:var(--soft-yellow)}
+.feedback-point h2{font-size:16px;line-height:22px;margin-bottom:3px}
+.feedback-point p{font-size:12px;line-height:17px;color:var(--plum)}
+.feedback-actions{display:flex;flex-direction:column;gap:12px;margin-top:auto;padding-top:18px}
+.feedback-actions .btn-sage{color:white}
+
+/* Career roadmap */
+.roadmap-screen h1{margin-bottom:16px}
+.roadmap-career{height:92px;flex:none;background:var(--sage-green);border-radius:16px;padding:13px 14px;display:flex;flex-direction:column;justify-content:center;gap:2px}
+.roadmap-career span{font-size:10px;font-weight:700;letter-spacing:.4px}
+.roadmap-career strong{font-family:var(--font-heading);font-size:27px;line-height:34px;font-weight:700;overflow-wrap:anywhere}
+.roadmap-timeline{display:flex;flex-direction:column;margin-top:18px;flex:1}
+.roadmap-step{position:relative;display:grid;grid-template-columns:32px 50px 1fr;gap:8px;align-items:start;min-height:100px;padding:10px 0 12px}
+.roadmap-step:not(:last-child)::after{content:'';position:absolute;left:13px;top:43px;bottom:-2px;width:2px;background:var(--border)}
+.roadmap-marker{z-index:1;width:27px;height:27px;border-radius:50%;background:var(--soft-yellow);display:grid;place-items:center;font-size:12px;font-weight:600}
+.roadmap-icon{width:44px;height:44px;border-radius:9px;display:grid;place-items:center;margin-top:2px}
+.roadmap-copy h2{font-size:14px;line-height:20px;font-weight:700;margin-bottom:3px}
+.roadmap-copy p{font-size:12px;line-height:17px;color:var(--text-secondary)}
+.roadmap-action{margin-top:auto;padding-top:10px}
+
+/* Saved careers */
+.saved-screen h1{margin-top:12px}
+.saved-instruction{font-size:11px;line-height:16px;color:var(--text-secondary);margin-top:2px}
+.saved-list{display:flex;flex-direction:column;gap:8px;margin-top:20px;margin-bottom:18px}
+.saved-career-card{min-height:74px;border-radius:12px;background:var(--white);display:flex;align-items:center;padding:0 8px 0 10px;gap:6px}
+.saved-career-open{display:flex;align-items:center;gap:12px;flex:1;min-width:0;height:100%;border:0;background:transparent;text-align:left}
+.saved-career-open>span{display:flex;flex-direction:column;min-width:0}
+.saved-career-open strong{font-size:14px;line-height:19px;font-weight:700;overflow-wrap:anywhere}
+.saved-career-open small{font-size:11px;line-height:16px;color:var(--text-secondary)}
+.saved-career-card .icon-button{width:44px;height:44px}
+.saved-screen .bottom-nav{margin-top:auto}
+
+/* Empty saved state */
+.empty-state-screen h1{margin-top:12px}
+.empty-state-content{display:flex;flex-direction:column;align-items:center;text-align:center;margin:auto 0;transform:translateY(-12px)}
+.empty-bookmark{width:80px;height:80px;border-radius:16px;background:var(--soft-yellow);display:grid;place-items:center;margin-bottom:14px}
+.empty-bookmark img{width:56px;height:56px;object-fit:contain}
+.empty-state-content h2{font-size:20px;line-height:28px;font-weight:700;margin-bottom:6px}
+.empty-state-content p{font-family:var(--font-heading);font-size:18px;line-height:26px;max-width:300px;margin-bottom:14px}
+.empty-state-content .btn{min-height:46px}
+.empty-state-screen .bottom-nav{margin-top:auto}
+
+@media(max-width:359px){
+  .comparison-columns p{font-size:9px}
+  .roadmap-career strong{font-size:23px}
+  .poster-art{height:184px;padding:10px}
+  .poster-option.is-selected .poster-art{padding:9px}
+  .feedback-point{grid-template-columns:48px 1fr;gap:8px}
+}
