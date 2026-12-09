@@ -1,0 +1,19 @@
+// The six careers and their content come from the final Figma prototype.
+const rows = [
+  [1, 'Design', 'UI/UX Designer', 'UI/UX Designer', 'Design screens and make digital products easier to use.', 'Design websites and apps that are easier for people to use.', ['Talk with users about what they need.', 'Sketch screens and build prototypes.', 'Test designs and improve user experiences.'], 'User research, visual design, prototyping and communication.', 'Research users, sketch screens and test ideas.', 'Visual thinking, empathy and communication.', 'Design principles, Figma and user research.', 'Visual thinking'],
+  [2, 'Technology', 'Software Developer', 'Software Dev.', 'Build and test apps, websites, and other software.', 'Build apps, websites and software that solve everyday problems.', ['Write and test code for digital products.', 'Fix bugs and improve software performance.', 'Work with a team to plan new features.'], 'Programming, logical thinking, debugging and teamwork.', 'Write code, fix bugs and build features.', 'Logic, problem-solving and teamwork.', 'Programming basics, algorithms and projects.', 'Logical thinking'],
+  [3, 'Education', 'Teacher', 'Teacher', 'Help students learn new skills and understand new ideas.', 'Help students gain knowledge, develop skills and build confidence.', ['Plan lessons and prepare learning materials.', 'Explain new ideas and guide students.', 'Review progress and give useful feedback.'], 'Communication, patience, subject knowledge and lesson planning.', 'Plan lessons, explain ideas and guide learners.', 'Communication, patience and planning.', 'Subject knowledge and teaching methods.', 'Communication'],
+  [4, 'Healthcare', 'Doctor', 'Doctor', "Diagnose illnesses, treat patients, and improve people's health.", 'Diagnose illnesses, care for patients and help people stay healthy.', ['Examine patients and discuss symptoms.', 'Interpret test results and plan treatment.', 'Explain care options and support recovery.'], 'Medical knowledge, empathy, critical thinking and attention to detail.', 'Examine patients and plan appropriate care.', 'Empathy, science and critical thinking.', 'Biology, chemistry and medical education.', 'Critical thinking'],
+  [5, 'Business', 'Marketing Specialist', 'Marketing', 'Promote products, understand customers, and develop marketing strategies.', 'Understand customers and create campaigns that promote products or services.', ['Research audiences and market trends.', 'Plan campaigns and create content.', 'Track results and improve marketing plans.'], 'Creativity, communication, data analysis and strategic thinking.', 'Research audiences and plan campaigns.', 'Creativity, communication and data analysis.', 'Marketing basics, research and analytics.', 'Audience insight'],
+  [6, 'Architecture', 'Architect', 'Architect', 'Plan buildings and design spaces for people to use.', 'Design buildings and spaces that are safe, useful and inspiring.', ['Sketch building designs and make models.', 'Plan spaces around people’s needs.', 'Work with engineers to develop safe designs.'], 'Spatial thinking, drawing, design software and problem-solving.', 'Sketch designs, plan spaces and work with engineers.', 'Spatial thinking, drawing and problem-solving.', 'Geometry, design software and architecture.', 'Spatial thinking'],
+]
+
+export const careers = rows.map(([id, category, name, shortName, summary, description, responsibilities, skills, comparisonTasks, comparisonSkills, learning, focus]) => ({
+  id, category, name, shortName, summary, description, responsibilities, skills,
+  comparisonTasks, comparisonSkills, learning, focus,
+  icon: '/bolashaq/career-' + id + '.svg',
+}))
+export const categories = careers.map(career => career.category)
+export function getCareer(id) {
+  return careers.find(career => career.id === Number(id))
+}
